@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContaExcel | Software Contable y Fiscal para tu Despacho</title>
+    <meta name="description" content="Automatiza la contabilidad de tus clientes con Sistema ContaExcel. Genera reportes, concilia CFDI masivamente y simplifica tu práctica fiscal hoy mismo.">
+    <meta name="keywords" content="software contable, contabilidad clientes, contaexcel, despacho contable, cfdi contabilidad, excel fiscal">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.contaexcel.com/">
+    <meta property="og:title" content="ContaExcel | Software Contable para Contadores">
+    <meta property="og:description" content="Lleva la contabilidad de tus clientes de manera fácil, rápida y automatizada con el Sistema ContaExcel.">
+    <meta property="og:image" content="assets/dashboard.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="ContaExcel | Software Contable para Contadores">
+    <meta property="twitter:description" content="Lleva la contabilidad de tus clientes de manera fácil, rápida y automatizada con el Sistema ContaExcel.">
+    <meta property="twitter:image" content="assets/dashboard.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Preload LCP Image -->
+    <link rel="preload" href="assets/dashboard.png" as="image" fetchpriority="high">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="mainHeader">
+        <div class="header-container">
+            <a href="#" class="logo-area" id="logoLink">
+                <img src="assets/logo.png" alt="ContaExcel Logo" class="logo-img" width="40" height="40">
+                <span class="logo-text">ContaExcel</span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#beneficios" class="nav-link">Beneficios</a></li>
+                    <li><a href="#catalogo" class="nav-link">Catálogo</a></li>
+                    <li><a href="#simulador" class="nav-link">Probar Método</a></li>
+                    <li><a href="#como-funciona" class="nav-link">¿Cómo funciona?</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+                <div class="nav-cta-mobile">
+                    <a href="#catalogo" class="btn btn-outline">Ver Catálogo</a>
+                </div>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#catalogo" class="btn btn-outline btn-desktop-only" id="headerCtaBtn">Comprar Ahora</a>
+                
+                <!-- Hamburger Menu Button -->
+                <button class="hamburger-btn" id="hamburgerBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-content reveal fade-up">
+                    <div class="badge-premium">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                        <span>Software Premium para Despachos</span>
+                    </div>
+                    <h1 class="hero-title">CONTABILIDAD DE TUS CLIENTES</h1>
+                    <p class="hero-description">
+                        Automatiza la descarga fiscal, concilia cuentas de forma masiva y genera estados financieros listos en minutos. La solución preferida por contadores que valoran su tiempo.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#catalogo" class="btn btn-primary btn-rounded" id="heroPrimaryCta">MÁS INFORMACIÓN</a>
+                        <a href="assets/ContaExcel_Demo_Plantilla.csv" download="ContaExcel_Demo_Plantilla.csv" class="btn btn-text" id="heroSecondaryLink">
+                            Descargar Plantilla Demo
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual reveal fade-left">
+                    <div class="dashboard-wrapper">
+                        <img src="assets/dashboard.png" alt="Vista del Sistema ContaExcel" class="dashboard-img" loading="eager" width="600" height="600">
+                        <div class="floating-stat stat-1">
+                            <span class="stat-icon">📈</span>
+                            <div>
+                                <p class="stat-label">Eficiencia</p>
+                                <p class="stat-value">+85%</p>
+                            </div>
+                        </div>
+                        <div class="floating-stat stat-2">
+                            <span class="stat-icon">🔒</span>
+                            <div>
+                                <p class="stat-label">Cálculos Seguros</p>
+                                <p class="stat-value">100% SAT</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Curve Background Separator -->
+            <div class="hero-wave">
+                <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,42.7C1120,32,1280,32,1360,32L1440,32L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z" fill="var(--color-bg-light)"></path>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section id="beneficios" class="benefits-section">
+            <div class="container">
+                <div class="section-header reveal fade-up">
+                    <span class="section-tagline">¿Por qué elegir ContaExcel?</span>
+                    <h2 class="section-title">Diseñado para hacer tu vida contable más fácil</h2>
+                    <p class="section-description">Olvídate de las hojas de cálculo manuales y propensas a errores. Nuestro software automatiza las tareas operativas de punta a punta.</p>
+                </div>
+                
+                <div class="benefits-grid">
+                    <div class="benefit-card reveal fade-up">
+                        <div class="benefit-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                        </div>
+                        <h3>Descarga Masiva CFDI</h3>
+                        <p>Descarga miles de facturas y complementos de pago directamente del SAT con un solo clic. Sin límites diarios.</p>
+                    </div>
+
+                    <div class="benefit-card reveal fade-up" style="transition-delay: 0.1s;">
+                        <div class="benefit-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                        </div>
+                        <h3>Conciliación Dinámica</h3>
+                        <p>Nuestro algoritmo cruza automáticamente tus XML con los movimientos bancarios, sugiriendo pólizas instantáneamente.</p>
+                    </div>
+
+                    <div class="benefit-card reveal fade-up" style="transition-delay: 0.2s;">
+                        <div class="benefit-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                        </div>
+                        <h3>Reportes Inteligentes</h3>
+                        <p>Genera Balanzas de Comprobación, Estados de Resultados y hojas de trabajo listos para exportar a Microsoft Excel.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Digital Catalog Section -->
+        <section id="catalogo" class="catalog-section">
+            <div class="container">
+                <div class="section-header reveal fade-up">
+                    <span class="section-tagline">Catálogo Digital</span>
+                    <h2 class="section-title">Soluciones a tu medida</h2>
+                    <p class="section-description">Impulsa tu despacho contable con nuestras herramientas premium adaptadas a la legislación fiscal vigente.</p>
+                </div>
+
+                <div class="catalog-grid">
+                    <!-- Main Product Card: SISTEMA CONTAEXCEL -->
+                    <div class="product-card main-product reveal fade-up">
+                        <div class="badge-featured">MÁS POPULAR</div>
+                        <div class="product-image-container">
+                            <img src="assets/dashboard.png" alt="Sistema ContaExcel Dashboard" class="product-img">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">SISTEMA CONTAEXCEL</h3>
+                            <p class="product-desc">Licencia anual completa. Permite el registro ilimitado de RFCs de clientes, contabilidad electrónica automatizada, cálculo de impuestos federales e importación express de pólizas.</p>
+                            <ul class="product-specs">
+                                <li>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    Clientes y RFCs Ilimitados
+                                </li>
+                                <li>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    Descarga SAT Integrada
+                                </li>
+                                <li>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    Cálculo de IVA, ISR y DIOT
+                                </li>
+                            </ul>
+                            <div class="product-price-block">
+                                <span class="price-label">Suscripción Anual</span>
+                                <span class="product-price"><strong>$2,499 MXN</strong></span>
+                            </div>
+                            <a href="#contacto" class="btn btn-accent btn-block" id="buyContaexcelBtn">¡LO QUIERO!</a>
+                        </div>
+                    </div>
+
+                    <!-- Catalog Item 2: Add-on XML Masivo -->
+                    <div class="product-card reveal fade-up" style="transition-delay: 0.1s;">
+                        <div class="product-image-container">
+                            <div class="placeholder-visual asset-xml">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg>
+                                <span>XML Extra Plus</span>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">MÓDULO DESCARGA XML MASIVO</h3>
+                            <p class="product-desc">Descarga facturas emitidas y recibidas directo del webservice del SAT en lotes de hasta 200,000 archivos diarios. Ideal para auditorías fiscales rápidas.</p>
+                            <div class="product-price-block">
+                                <span class="price-label">Pago Único</span>
+                                <span class="product-price"><strong>$999 MXN</strong></span>
+                            </div>
+                            <a href="#contacto" class="btn btn-secondary btn-block" id="buyXmlBtn">¡LO QUIERO!</a>
+                        </div>
+                    </div>
+
+                    <!-- Catalog Item 3: Módulo de Nóminas -->
+                    <div class="product-card reveal fade-up" style="transition-delay: 0.2s;">
+                        <div class="product-image-container">
+                            <div class="placeholder-visual asset-nominas">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                                <span>Nómina System</span>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">MÓDULO DE NÓMINAS EXCEL</h3>
+                            <p class="product-desc">Calcula retenciones de IMSS, Infonavit, ISR de salarios y timbra recibos CFDI de nómina de forma masiva directo desde una cómoda plantilla dinámica.</p>
+                            <div class="product-price-block">
+                                <span class="price-label">Suscripción Anual</span>
+                                <span class="product-price"><strong>$1,499 MXN</strong></span>
+                            </div>
+                            <a href="#contacto" class="btn btn-secondary btn-block" id="buyNominasBtn">¡LO QUIERO!</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Simulator Section -->
+        <section id="simulador" class="simulator-section">
+            <div class="container">
+                <div class="section-header reveal fade-up">
+                    <span class="section-tagline">Simulador en Vivo</span>
+                    <h2 class="section-title">Prueba el Método ContaExcel</h2>
+                    <p class="section-description">Experimenta cómo procesamos facturas fiscales y las conciliamos automáticamente con tus movimientos bancarios directamente desde tu navegador.</p>
+                </div>
+
+                <div class="simulator-card reveal fade-up">
+                    <!-- Tab Headers (Excel Sheet Style) -->
+                    <div class="excel-header">
+                        <div class="excel-actions-bar">
+                            <span class="excel-btn-dot close"></span>
+                            <span class="excel-btn-dot minimize"></span>
+                            <span class="excel-btn-dot expand"></span>
+                            <div class="excel-title-bar">ContaExcel_Simulador_Fiscal.xlsx - Microsoft Excel</div>
+                        </div>
+                        <div class="excel-ribbon">
+                            <div class="ribbon-tabs">
+                                <span class="ribbon-tab active">Inicio</span>
+                                <span class="ribbon-tab">Datos SAT</span>
+                                <span class="ribbon-tab">Bancos</span>
+                                <span class="ribbon-tab">Conciliación</span>
+                            </div>
+                            <div class="ribbon-actions">
+                                <button class="sim-action-btn" id="btnLoadXmls">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                                    Cargar XMLs del SAT
+                                </button>
+                                <button class="sim-action-btn disabled" id="btnConciliate" disabled>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                                    Conciliar Bancos (SAT vs Estados de Cuenta)
+                                </button>
+                                <a href="assets/ContaExcel_Demo_Plantilla.csv" download="ContaExcel_Demo_Plantilla.csv" class="sim-action-btn disabled" id="btnExportExcel" style="pointer-events: none;">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                                    Exportar Plantilla (.csv)
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Simulator Spreadsheet Area -->
+                    <div class="excel-grid-container">
+                        <!-- Left Panel: Instructions -->
+                        <div class="sim-instructions">
+                            <h4 id="simStepTitle">Paso 1: Carga los XMLs de prueba</h4>
+                            <p id="simStatusText">Presiona el botón "Cargar XMLs del SAT" para importar las facturas recibidas de tus proveedores en la simulación.</p>
+                            <div class="sim-progress-wrapper hide" id="simProgressWrapper">
+                                <div class="sim-progress-bar" id="simProgressBar"></div>
+                            </div>
+                        </div>
+
+                        <!-- Right Panel: Data Sheet -->
+                        <div class="excel-sheet-wrapper">
+                            <table class="excel-table" id="simTable">
+                                <thead>
+                                    <tr>
+                                        <th>Fecha</th>
+                                        <th>Folio Fiscal (UUID)</th>
+                                        <th>RFC Emisor</th>
+                                        <th>Concepto</th>
+                                        <th>Total ($)</th>
+                                        <th>Estatus SAT</th>
+                                        <th>Conciliación</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="empty-row-placeholder">
+                                        <td colspan="7" style="text-align: center; color: var(--color-text-muted); padding: 40px 0;">
+                                            Hoja vacía. Presiona "Cargar XMLs del SAT" para iniciar la simulación.
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Status Bar -->
+                    <div class="excel-status-bar">
+                        <span class="excel-status-mode">Listo</span>
+                        <div class="excel-sheet-selectors">
+                            <span class="sheet-tab active">Auxiliar XML vs Bancos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline: How It Works -->
+        <section id="como-funciona" class="how-it-works-section">
+            <div class="container">
+                <div class="section-header reveal fade-up">
+                    <span class="section-tagline">Pasos Sencillos</span>
+                    <h2 class="section-title">Comienza en 3 sencillos pasos</h2>
+                    <p class="section-description">Olvídate de instalaciones complejas. ContaExcel está diseñado para ser productivo desde el primer día.</p>
+                </div>
+
+                <div class="steps-timeline">
+                    <div class="step-item reveal fade-right">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Descarga e Instala</h3>
+                            <p>Instala la plantilla inteligente integrada en Excel con un instalador rápido y seguro de un solo clic.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="step-item reveal fade-left">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Sincroniza con el SAT</h3>
+                            <p>Ingresa tu RFC y contraseña para descargar directamente facturas y comenzar la conciliación automatizada.</p>
+                        </div>
+                    </div>
+
+                    <div class="step-item reveal fade-right">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Genera tu Contabilidad</h3>
+                            <p>Obtén balanzas de comprobación y reportes de impuestos en un par de segundos listos para ser presentados.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials-section">
+            <div class="container">
+                <div class="section-header reveal fade-up">
+                    <span class="section-tagline">Opiniones reales</span>
+                    <h2 class="section-title">¿Qué dicen nuestros clientes?</h2>
+                </div>
+
+                <div class="testimonials-grid">
+                    <div class="testimonial-card reveal fade-up">
+                        <p class="testimonial-text">"Implementar el Sistema ContaExcel en el despacho nos ha ahorrado más del 70% del tiempo operativo en la descarga y conciliación XML. Ahora nos enfocamos en asesorar al cliente."</p>
+                        <div class="client-profile">
+                            <div class="avatar-placeholder">M.R</div>
+                            <div>
+                                <h4 class="client-name">L.C. Mónica Rodríguez</h4>
+                                <p class="client-company">Rodríguez & Asociados</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card reveal fade-up" style="transition-delay: 0.15s;">
+                        <p class="testimonial-text">"La flexibilidad de trabajar en Excel con el poder de un sistema de base de datos integrado del SAT es increíble. El soporte técnico responde en minutos, altamente recomendados."</p>
+                        <div class="client-profile">
+                            <div class="avatar-placeholder">H.V</div>
+                            <div>
+                                <h4 class="client-name">C.P. Hugo Valenzuela</h4>
+                                <p class="client-company">Contador Independiente</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Lead Form Section -->
+        <section id="contacto" class="contact-section">
+            <div class="container contact-wrapper reveal fade-up">
+                <div class="contact-info-panel">
+                    <h2>¿Listo para optimizar tu tiempo?</h2>
+                    <p>Déjanos tus datos y un ejecutivo se pondrá en contacto contigo para ofrecerte una demostración personalizada sin costo y resolver todas tus dudas sobre licencias.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            <span>+52 55 7489 1522</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            <span>angel.orozcoibarra@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-panel">
+                    <form id="leadForm" class="lead-form">
+                        <div class="form-group">
+                            <label for="userName">Nombre Completo</label>
+                            <input type="text" id="userName" name="name" placeholder="Ingresa tu nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="userEmail">Correo Electrónico</label>
+                            <input type="email" id="userEmail" name="email" placeholder="ejemplo@correo.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="userPhone">Teléfono / WhatsApp</label>
+                            <input type="tel" id="userPhone" name="phone" placeholder="10 dígitos" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="bankStatement">Estado de Cuenta (Opcional - PDF)</label>
+                            <input type="file" id="bankStatement" name="bankStatement" accept=".pdf" class="file-input">
+                        </div>
+                        <div class="form-group">
+                            <label for="interestProduct">Producto de Interés</label>
+                            <select id="interestProduct" name="product" required>
+                                <option value="sistema-contaexcel">SISTEMA CONTAEXCEL ($2,499 Anual)</option>
+                                <option value="modulo-xml">Módulo Descarga XML Masivo ($999 Único)</option>
+                                <option value="modulo-nominas">Módulo de Nóminas Excel ($1,499 Anual)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-accent btn-block" id="formSubmitBtn">Solicitar Información</button>
+                    </form>
+                    <div id="formSuccessMessage" class="form-success-msg hide">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span>¡Mensaje enviado con éxito! Nos comunicaremos en breve.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="#" class="logo-area">
+                    <img src="assets/logo.png" alt="ContaExcel Logo" class="logo-img" width="30" height="30">
+                    <span class="logo-text">ContaExcel</span>
+                </a>
+                <p>La combinación perfecta entre la versatilidad de Excel y la potencia de la automatización fiscal.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#beneficios">Beneficios</a></li>
+                    <li><a href="#catalogo">Catálogo</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-legal">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Términos de Servicio</a></li>
+                    <li><a href="#">Aviso de Privacidad</a></li>
+                    <li><a href="#">Políticas de Devolución</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 ContaExcel. Todos los derechos reservados. Diseñado para profesionistas contables.</p>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>

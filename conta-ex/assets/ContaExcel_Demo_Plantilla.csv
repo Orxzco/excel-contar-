@@ -1,0 +1,8 @@
+Fecha,Folio Fiscal (UUID),RFC Emisor,Nombre Emisor,Concepto,Subtotal,IVA (16%),Total,Estatus SAT,Cuenta Contable Banco,Estado Conciliacion
+2026-06-01,CFDI-98234-A19C,GIM1203049F2,Grupo Industrial Mx S.A.,Compra de materia prima,13275.86,2124.14,15400.00,Vigente,1102-001 (Bancomer),Conciliado
+2026-06-02,CFDI-01923-D38E,TEL8410291D9,Teléfonos de México SAB,Servicio de telefonía e internet,1896.55,303.45,2200.00,Vigente,1102-001 (Bancomer),Conciliado
+2026-06-03,CFDI-33124-E82A,CFE370814JC2,Comisión Federal de Electricidad,Consumo de energía eléctrica,3017.24,482.76,3500.00,Vigente,1102-001 (Bancomer),Conciliado
+2026-06-04,CFDI-77491-G82C,PRO930101FA4,Proveedora de Papelería S.A.,Consumibles de oficina,1120.69,179.31,1300.00,Vigente,1102-002 (Santander),Conciliado
+2026-06-05,CFDI-55829-K11D,ASO8812039K2,Asesores Profesionales S.C.,Honorarios consultoría mensual,17241.38,2758.62,20000.00,Vigente,1102-001 (Bancomer),Pendiente
+2026-06-06,CFDI-44910-M92F,HOT9205128D8,Hoteles y Viajes S.A.,Gastos de viaje y representación,2155.17,344.83,2500.00,Cancelado,0000-000 (No Aplica),Cancelado
+2026-06-07,CFDI-11029-N38B,OFF950618D82,Office Depot de México,Compra de equipo de cómputo laptop,15517.24,2482.76,18000.00,Vigente,1102-002 (Santander),Pendiente
